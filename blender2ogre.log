@@ -1,0 +1,12 @@
+2025-09-19 20:37:31 [ INFO] Target_path: G:\game\tiqumoxing\宠物鳄鱼
+2025-09-19 20:37:31 [ INFO] Target_file_name: 宠物鳄鱼.mesh
+2025-09-19 20:37:31 [ INFO] * Loading mesh from: G:\game\tiqumoxing\宠物鳄鱼\宠物鳄鱼.mesh
+2025-09-19 20:37:31 [ INFO] * Parsing file: G:\game\tiqumoxing\宠物鳄鱼\宠物鳄鱼.mesh.xml ...
+2025-09-19 20:37:31 [ INFO] - Done at 0.08 seconds
+2025-09-19 20:37:31 [ERROR] OgreXMLConverter returned with non-zero status, check OgreXMLConverter.log
+2025-09-19 20:37:31 [ INFO] D:\Program Files\Blender Foundation\ogre-sdk-v1.12.13-vc15-x64\bin\OgreXMLConverter.exe -q -byte -log G:\game\tiqumoxing\宠物鳄鱼\OgreXMLConverter.log G:\game\tiqumoxing\宠物鳄鱼\宠物鳄鱼.skeleton
+2025-09-19 20:37:31 [WARNING] Failed to load linked skeleton
+2025-09-19 20:37:31 [ INFO] * Collecting mesh data...
+2025-09-19 20:37:31 [ INFO] * Parsing material file: G:\game\tiqumoxing\宠物鳄鱼\绿色宠物鳄鱼.material
+2025-09-19 20:37:31 [ INFO] * Collecting pose data...
+2025-09-19 20:37:31 [ INFO] + Creating mesh: 宠物鳄鱼

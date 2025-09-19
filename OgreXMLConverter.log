@@ -1,0 +1,10 @@
+20:37:31: Creating resource group General
+20:37:31: Creating resource group OgreInternal
+20:37:31: Creating resource group OgreAutodetect
+20:37:31: Registering ResourceManager for type Mesh
+20:37:31: Registering ResourceManager for type Material
+20:37:31: Registering ResourceManager for type Skeleton
+20:37:31: Error: Exceeded the maximum number of bones per skeleton.
+20:37:31: Unregistering ResourceManager for type Skeleton
+20:37:31: Unregistering ResourceManager for type Material
+20:37:31: Unregistering ResourceManager for type Mesh
